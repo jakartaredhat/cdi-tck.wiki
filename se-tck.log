@@ -1,0 +1,588 @@
+starksm@Scotts-Mac-Studio jboss-tck-runner % mvn test -Dincontainer=se
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ----------------< org.jboss.weld:weld-jboss-runner-tck >----------------
+[INFO] Building CDI TCK runner (4.1) for Weld (WildFly) 6.0.0.Beta1
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] Parameter 'forkMode' is unknown for plugin 'maven-surefire-plugin:3.2.5:test (default-test)'
+[INFO]
+[INFO] --- enforcer:3.0.0-M3:enforce (enforce-maven-version) @ weld-jboss-runner-tck ---
+[INFO]
+[INFO] --- build-helper:3.2.0:maven-version (default) @ weld-jboss-runner-tck ---
+[INFO]
+[INFO] --- build-helper:3.2.0:parse-version (default) @ weld-jboss-runner-tck ---
+[INFO]
+[INFO] --- buildnumber:1.4:create (set-build-properties) @ weld-jboss-runner-tck ---
+[INFO] Executing: /bin/sh -c cd '/private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner' && 'git' 'rev-parse' '--verify' 'HEAD'
+[INFO] Working directory: /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner
+[INFO] Storing buildNumber: unavailable at timestamp: March 2, 2024 2:17:53 AM CST
+[WARNING] Cannot get the branch information from the git repository:
+Detecting the current branch failed: fatal: not a git repository (or any of the parent directories): .git
+
+[INFO] Executing: /bin/sh -c cd '/private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner' && 'git' 'rev-parse' '--verify' 'HEAD'
+[INFO] Working directory: /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner
+[INFO] Storing buildScmBranch: UNKNOWN_BRANCH
+[INFO]
+[INFO] --- formatter:2.23.0:format (default) @ weld-jboss-runner-tck ---
+[INFO] Processed 2 files in 465ms (Formatted: 0, Skipped: 0, Unchanged: 2, Failed: 0, Readonly: 0)
+[INFO]
+[INFO] --- impsort:1.9.0:sort (sort-imports) @ weld-jboss-runner-tck ---
+[INFO] Processed 2 files in 00:00.006 (Already Sorted: 2, Needed Sorting: 0)
+[INFO]
+[INFO] --- remote-resources:1.7.0:process (attach-license) @ weld-jboss-runner-tck ---
+[INFO] Preparing remote bundle org.jboss.weld:weld-license:1
+[INFO] Copying 2 resources from 1 bundle.
+[INFO]
+[INFO] --- resources:3.2.0:resources (default-resources) @ weld-jboss-runner-tck ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 5 resources
+[INFO] skip non existing resourceDirectory /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner/src/test/weld-se
+[INFO] Copying 2 resources
+[INFO]
+[INFO] --- dependency:3.2.0:copy-dependencies (copy-weld-dependencies) @ weld-jboss-runner-tck ---
+[INFO] Copying weld-porting-package-tck-6.0.0.Beta1.jar to /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner/target/dependency/lib/weld-porting-package-tck.jar
+[INFO]
+[INFO] --- compiler:3.12.1:compile (default-compile) @ weld-jboss-runner-tck ---
+[INFO] No sources to compile
+[INFO]
+[INFO] --- resources:3.2.0:testResources (default-testResources) @ weld-jboss-runner-tck ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 5 resources
+[INFO] Copying 2 resources
+[INFO]
+[INFO] --- dependency:3.2.0:copy (copy-test-suites) @ weld-jboss-runner-tck ---
+[INFO] Configured Artifact: jakarta.enterprise:cdi-tck-core-impl:suite:4.1.0:xml
+[INFO] jakarta.enterprise:cdi-tck-core-impl:suite:4.1.0:xml already exists in /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner/target/suites
+[INFO]
+[INFO] --- compiler:3.12.1:testCompile (default-testCompile) @ weld-jboss-runner-tck ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- dependency:3.2.0:copy-dependencies (copy-cdi-dependencies) @ weld-jboss-runner-tck ---
+[INFO] Copying weld-se-shaded-6.0.0.Beta1.jar to /private/tmp/cdi-tck-4.1.0/weld/jboss-tck-runner/target/weld-se-shaded.jar
+[INFO]
+[INFO] --- surefire:3.2.5:test (default-test) @ weld-jboss-runner-tck ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:17:57 AM org.jboss.cdi.tck.impl.testng.ConfigurationLoggingListener onStart
+INFO: CDI-TCK Implementation version: null
+Mar 02, 2024 2:17:57 AM org.jboss.cdi.tck.impl.testng.ConfigurationLoggingListener onStart
+INFO: CDI-TCK Specification version: null
+Mar 02, 2024 2:17:57 AM org.jboss.cdi.tck.impl.testng.ConfigurationLoggingListener onStart
+INFO: Jakarta CDI 4.1 TCK Configuration
+-----------------
+	CDI Core mode: false
+	Beans: org.jboss.weld.tck.BeansImpl@1ee6434
+	Contexts: org.jboss.weld.tck.ContextsImpl@71d78cac
+	Contextuals: org.jboss.weld.tck.ContextualsImpl@550f522b
+	CreationalContexts: org.jboss.weld.tck.CreationalContextsImpl@1842dc39
+	EL: org.jboss.weld.tck.ELImpl@6a7fc4c1
+	Library dir: null
+	Test DS: null
+	Test JMS connection factory: null
+	Test JMS queue: null
+	Test JMS topic: null
+	Test timeout factor: 100
+
+
+Mar 02, 2024 2:17:57 AM org.jboss.cdi.tck.impl.testng.SingleTestClassMethodInterceptor intercept
+INFO: Intercepting... [methods: 34, testRun: CDI TCK, suiteName: CDI TCK]
+Mar 02, 2024 2:17:57 AM org.jboss.cdi.tck.impl.testng.SingleTestClassMethodInterceptor intercept
+INFO: tckTest not set [time: 0 ms]
+Mar 02, 2024 2:17:57 AM org.jboss.arquillian.container.se.managed.ManagedSEDeployableContainer readJarFilesFromDirectory
+INFO: Add libraries from: target
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.instanceSelectAnnotationThrowsISEWhenAccessedAfterShutdown: 1/34 Failed tests: 0 (1)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 66094d6a-2a83-4d5a-ac0c-4517ed995810 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 66094d6a-2a83-4d5a-ac0c-4517ed995810 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.instanceSelectClassThrowsISEWhenAccessedAfterShutdown: 2/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container c959fc65-8ed8-451d-976d-cc257ef1a28d initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container c959fc65-8ed8-451d-976d-cc257ef1a28d shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.seContainerThrowsISEWhenAccessingBmAtShutdownContainer: 3/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 6d8dadc7-0a01-4a99-b4d7-d00ba941725e initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 6d8dadc7-0a01-4a99-b4d7-d00ba941725e shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddDecorator: 4/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container e0f189fb-9851-4bd5-a744-c2f818944b15 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container e0f189fb-9851-4bd5-a744-c2f818944b15 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddExtensionAsClass: 5/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 8e9fc526-189f-43b9-971b-e05077b97592 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 8e9fc526-189f-43b9-971b-e05077b97592 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddExtensionAsExtensionInstance: 6/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 321b7e1f-9f39-4ac5-b8b3-892136e2a0b2 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 321b7e1f-9f39-4ac5-b8b3-892136e2a0b2 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddInterceptor: 7/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 46334490-9f84-4422-a863-8ea831254ed3 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 46334490-9f84-4422-a863-8ea831254ed3 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddPackageNotRecursively: 8/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 5b698551-a8df-4b86-b69c-7ba287f6cb98 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 5b698551-a8df-4b86-b69c-7ba287f6cb98 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAddPackageRecursively: 9/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 065f77d5-8102-41b3-807e-590800d7aabd initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 065f77d5-8102-41b3-807e-590800d7aabd shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testAlternativesInSE: 10/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 387d37d1-0d5e-4893-babb-dd67b9d1d17f initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 387d37d1-0d5e-4893-babb-dd67b9d1d17f shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testContainerCloseMethodOnNotInitializedContainer: 11/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container f5766d83-c2f9-48aa-9704-3defe1ad6f6a initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container f5766d83-c2f9-48aa-9704-3defe1ad6f6a shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testContainerIsInitialized: 12/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container cc901bab-6250-44aa-8cd5-93197ad6e496 initialized
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container cc901bab-6250-44aa-8cd5-93197ad6e496 shut down
+Mar 02, 2024 2:17:58 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testInvocationOfInitializedMethodReturnsNewSeContainerInstance: 13/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:58 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:58 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 5f45f5c8-8e3f-4531-9260-62a4ae625dcf initialized
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 5f45f5c8-8e3f-4531-9260-62a4ae625dcf shut down
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 2332c563-2a8d-4e2e-ad2f-98e7e6b08705 initialized
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 2332c563-2a8d-4e2e-ad2f-98e7e6b08705 shut down
+Mar 02, 2024 2:17:59 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testSeContainerLookup: 14/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:59 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 9efc83cd-0745-42f8-85ac-73cb704dcbdc initialized
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 9efc83cd-0745-42f8-85ac-73cb704dcbdc shut down
+Mar 02, 2024 2:17:59 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke BootstrapSEContainerTest.testSyntheticArchive: 15/34 Failed tests: 0 (1)
+Mar 02, 2024 2:17:59 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 7a726e84-d240-466a-8a63-f653ecd37ef2 initialized
+Mar 02, 2024 2:17:59 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 7a726e84-d240-466a-8a63-f653ecd37ef2 shut down
+Mar 02, 2024 2:17:59 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:17:59 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke InvalidContextualReferenceTest.testReferenceUsedAfterContainerShutdown: 16/34 Failed tests: 0 (2)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:00 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:00 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:00 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:00 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 8b263ffb-5663-411d-9996-6d2f801bf814 initialized
+Mar 02, 2024 2:18:00 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 8b263ffb-5663-411d-9996-6d2f801bf814 shut down
+Mar 02, 2024 2:18:01 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:01 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke CustomClassLoaderSETest.testCustomClassLoader: 17/34 Failed tests: 0 (3)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:01 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:01 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:01 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:01 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:01 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 79ebf05e-de06-46f5-8665-9485886c7393 initialized
+Mar 02, 2024 2:18:01 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 79ebf05e-de06-46f5-8665-9485886c7393 shut down
+Mar 02, 2024 2:18:02 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:02 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ContextSETest.applicationContextSharedBetweenAllBeansWithinContainer: 18/34 Failed tests: 0 (4)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:02 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container efebf423-4304-486b-9487-1df1ef8cf91f initialized
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container efebf423-4304-486b-9487-1df1ef8cf91f shut down
+Mar 02, 2024 2:18:02 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ContextSETest.testEventIsFiredWhenAplicationContextDestroyed: 19/34 Failed tests: 0 (4)
+Mar 02, 2024 2:18:02 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 77fb8840-6831-45f7-96f1-f4362bd9c728 initialized
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 77fb8840-6831-45f7-96f1-f4362bd9c728 shut down
+Mar 02, 2024 2:18:02 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ContextSETest.testEventIsFiredWhenAplicationContextInitialized: 20/34 Failed tests: 0 (4)
+Mar 02, 2024 2:18:02 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container c110a638-552e-4266-8b49-96298fb2b063 initialized
+Mar 02, 2024 2:18:02 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container c110a638-552e-4266-8b49-96298fb2b063 shut down
+Mar 02, 2024 2:18:03 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:03 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextByInterceptorTest.builtInInterceptorHasGivenPriority: 21/34 Failed tests: 0 (5)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:03 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:03 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:03 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:03 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 9c09ea78-eefe-4440-92ed-ff03c7a5faf1 initialized
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 9c09ea78-eefe-4440-92ed-ff03c7a5faf1 shut down
+Mar 02, 2024 2:18:04 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextByInterceptorTest.classInterceptorRequestContextActivation: 22/34 Failed tests: 0 (5)
+Mar 02, 2024 2:18:04 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container be7f7b1f-6998-47bc-ad00-3d4545a4a7d7 initialized
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container be7f7b1f-6998-47bc-ad00-3d4545a4a7d7 shut down
+Mar 02, 2024 2:18:04 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextByInterceptorTest.methodInterceptorRequestContextActivation: 23/34 Failed tests: 0 (5)
+Mar 02, 2024 2:18:04 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container c0696dc8-2ad1-4a71-bf29-c9b9a83a7771 initialized
+Mar 02, 2024 2:18:04 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container c0696dc8-2ad1-4a71-bf29-c9b9a83a7771 shut down
+Mar 02, 2024 2:18:04 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:05 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextProgrammaticallyTest.programmaticRequestContextActivation: 24/34 Failed tests: 0 (6)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:05 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 663c3bde-c57c-4984-8f43-b84a6b41d66e initialized
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 663c3bde-c57c-4984-8f43-b84a6b41d66e shut down
+Mar 02, 2024 2:18:05 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextProgrammaticallyTest.requestControllerBuiltInBeanAvailable: 25/34 Failed tests: 0 (6)
+Mar 02, 2024 2:18:05 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container da87a28c-aa13-4ac2-84c7-a67834ddb4a5 initialized
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container da87a28c-aa13-4ac2-84c7-a67834ddb4a5 shut down
+Mar 02, 2024 2:18:05 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ActivateRequestContextProgrammaticallyTest.requestControllerDeactivatedThrowsException: 26/34 Failed tests: 0 (6)
+Mar 02, 2024 2:18:05 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container ecc1e674-f1f6-4964-b5d8-9beb2e966594 initialized
+Mar 02, 2024 2:18:05 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container ecc1e674-f1f6-4964-b5d8-9beb2e966594 shut down
+Mar 02, 2024 2:18:06 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:06 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke CustomRequestContextSETest.defineCustomRequestContext: 27/34 Failed tests: 0 (7)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:06 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:06 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:06 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:06 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:06 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 03038f6b-0271-4aa4-a9d0-6f8bedbf38b2 initialized
+Mar 02, 2024 2:18:06 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 03038f6b-0271-4aa4-a9d0-6f8bedbf38b2 shut down
+Mar 02, 2024 2:18:07 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:07 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke RequestContextTest.requestContextIsActiveDuringAsyncObserverNotification: 28/34 Failed tests: 0 (8)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:07 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 1f2d8146-586a-43d2-95dc-7e69cabfa062 initialized
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 1f2d8146-586a-43d2-95dc-7e69cabfa062 shut down
+Mar 02, 2024 2:18:07 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke RequestContextTest.requestContextIsActiveDuringPostConstructCallback: 29/34 Failed tests: 0 (8)
+Mar 02, 2024 2:18:07 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 86ea3ddf-b099-4be5-8b17-d5b6031ea903 initialized
+Mar 02, 2024 2:18:07 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 86ea3ddf-b099-4be5-8b17-d5b6031ea903 shut down
+Mar 02, 2024 2:18:08 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:08 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke CustomCDIProviderTest.testCustomCDIProvider: 30/34 Failed tests: 0 (9)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:08 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:09 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:09 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ImplicitBeanArchiveSETest.testImplicitArchiveDiscovered: 31/34 Failed tests: 0 (10)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:09 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:10 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:10 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:10 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:10 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 5341217e-2154-4577-b38a-0bdcb346f873 initialized
+Mar 02, 2024 2:18:10 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 5341217e-2154-4577-b38a-0bdcb346f873 shut down
+Mar 02, 2024 2:18:11 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:11 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke ImplicitBeanArchiveWithSystemPropertyTest.testImplicitArchiveDiscovered: 32/34 Failed tests: 0 (11)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:11 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:11 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:11 AM org.jboss.weld.environment.deployment.discovery.ReflectionDiscoveryStrategy processAnnotatedDiscovery
+INFO: WELD-ENV-000014: Falling back to Java Reflection for bean-discovery-mode="annotated" discovery. Add org.jboss:jandex to the classpath to speed-up startup.
+Mar 02, 2024 2:18:11 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:11 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 3dd14c03-1e9c-4419-be10-16abfc71dfde initialized
+Mar 02, 2024 2:18:11 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 3dd14c03-1e9c-4419-be10-16abfc71dfde shut down
+Mar 02, 2024 2:18:12 AM org.jboss.arquillian.container.se.server.Main main
+INFO: JMXTestRunner initialized using [jdk.internal.loader.ClassLoaders$AppClassLoader@2aae9190]
+Mar 02, 2024 2:18:12 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke TrimmedBeanArchiveSETest.discoveredTypes: 33/34 Failed tests: 0 (12)
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Mar 02, 2024 2:18:12 AM org.jboss.arquillian.testenricher.cdi.container.BeanManagerProducer lookup
+INFO: BeanManager not found.
+Mar 02, 2024 2:18:12 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:12 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:13 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 7552af8c-ccd5-4a29-95f3-664ddb109d80 initialized
+Mar 02, 2024 2:18:13 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 7552af8c-ccd5-4a29-95f3-664ddb109d80 shut down
+Mar 02, 2024 2:18:13 AM org.jboss.cdi.tck.impl.testng.ProgressLoggingTestListener beforeInvocation
+INFO: Invoke StartupShutdownTest.testEvents: 34/34 Failed tests: 0 (13)
+Mar 02, 2024 2:18:13 AM org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 6.0.0 (Beta1)
+Mar 02, 2024 2:18:13 AM org.jboss.weld.bootstrap.WeldStartup startContainer
+INFO: WELD-000101: Transactional services not available. Injection of @Inject UserTransaction not available. Transactional observers will be invoked synchronously.
+Mar 02, 2024 2:18:13 AM org.jboss.weld.environment.se.WeldContainer fireContainerInitializedEvent
+INFO: WELD-ENV-002003: Weld SE container 94f5e96a-ad54-4874-b40d-5f975f051ebb initialized
+Mar 02, 2024 2:18:13 AM org.jboss.weld.environment.se.WeldContainer shutdown
+INFO: WELD-ENV-002001: Weld SE container 94f5e96a-ad54-4874-b40d-5f975f051ebb shut down
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.64 s -- in TestSuite
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- surefire-report:3.2.5:report-only (generate-test-report) @ weld-jboss-runner-tck ---
+[WARNING]  Parameter 'outputDirectory' is read-only, must not be used in configuration
+[INFO] Rendering content with org.apache.maven.skins:maven-default-skin:jar:1.3 skin.
+[WARNING] Unable to locate Test Source XRef to link to - DISABLED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  21.367 s
+[INFO] Finished at: 2024-03-02T02:18:14-06:00
+[INFO] ------------------------------------------------------------------------
+starksm@Scotts-Mac-Studio jboss-tck-runner %
