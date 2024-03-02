@@ -7,7 +7,7 @@
   Jakarta Contexts Dependency Injection 4.1
 - [x] TCK Version, digital SHA-256 fingerprint and download URL:<br/>
   https://download.eclipse.org/ee4j/cdi/4.1/cdi-tck-4.1.0-dist.zip,<br/>
-  426378939b89d5c294d744ae45ce0df1333868261db6b297b162972ecde9c5fe
+  446029ee1ce694d2a9ae8893d16be7afd7e1c0ed8705064b7095af174cf97ea0
 - [x] Public URL of TCK Results Summary:<br/>
   https://github.com/jakartaredhat/cdi-tck/wiki/Jakarta-CDI-4.1-TCK-Weld-Results
 - [x] Any Additional Specification Certification Requirements:<br/>
