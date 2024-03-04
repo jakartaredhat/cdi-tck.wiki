@@ -9,7 +9,7 @@
   https://download.eclipse.org/ee4j/cdi/4.1/cdi-tck-4.1.0-dist.zip,<br/>
   446029ee1ce694d2a9ae8893d16be7afd7e1c0ed8705064b7095af174cf97ea0
 - [x] Public URL of TCK Results Summary:<br/>
-  https://github.com/jakartaredhat/cdi-tck/wiki/Jakarta-CDI-4.1-TCK-Weld-Results
+  https://github.com/jakartaredhat/cdi-tck/wiki/Jakarta-CDI-4.1-TCK-Weld-Results-17.md
 - [x] Any Additional Specification Certification Requirements:<br/>
   Signature tests passed
 - [x] Java runtime used to run the implementation:<br/>
