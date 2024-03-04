@@ -10,6 +10,7 @@
   446029ee1ce694d2a9ae8893d16be7afd7e1c0ed8705064b7095af174cf97ea0
 - [x] Public URL of TCK Results Summary:<br/>
   https://github.com/jakartaredhat/cdi-tck/wiki/Jakarta-CDI-4.1-TCK-Weld-Results-17.md
+- https://github.com/jakartaredhat/cdi-tck/wiki/Jakarta-CDI-4.1-TCK-Weld-Results-21.md
 - [x] Any Additional Specification Certification Requirements:<br/>
   Signature tests passed
 - [x] Java runtime used to run the implementation:<br/>

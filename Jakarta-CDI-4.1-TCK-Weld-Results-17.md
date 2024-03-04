@@ -149,7 +149,7 @@ starksm@Scotts-Mac-Studio jboss-tck-runner % mvn test -Dincontainer=se
 [INFO] 
 [INFO] 
 ```
-[Full log](se-tck.log)
+[Full log](se-tck-17.log)
 
 ## Core TCK
 ```shell
@@ -166,4 +166,4 @@ starksm@Scotts-Mac-Studio jboss-tck-runner % mvn test -Dincontainer
 [INFO] Tests run: 1318, Failures: 0, Errors: 0, Skipped: 0
 [INFO]
 ```
-[Full log](core-tck.log)
+[Full log](core-tck-17.log)
