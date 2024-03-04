@@ -1,4 +1,4 @@
-# CDI TCK 4.1 Results
+# CDI TCK 4.1 Results (Java SE 17)
 
 ## Signature Test
 ```shell
